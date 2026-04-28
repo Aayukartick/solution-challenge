@@ -1,0 +1,42 @@
+{
+  "kpis": {
+    "totalShipments": 1420,
+    "disruptionsCaught": 85,
+    "avgTimeSaved": 14.5,
+    "onTimeRate": 92.4
+  },
+  "onTimeTrends": [
+    { "date": "2025-04-01", "rate": 91 },
+    { "date": "2025-04-08", "rate": 93 },
+    { "date": "2025-04-15", "rate": 90 },
+    { "date": "2025-04-22", "rate": 94 },
+    { "date": "2025-04-28", "rate": 92 }
+  ],
+  "disruptionsByType": [
+    { "type": "Weather", "count": 25 },
+    { "type": "Port Congestion", "count": 30 },
+    { "type": "Vehicle Breakdown", "count": 15 },
+    { "type": "Customs Hold", "count": 15 }
+  ],
+  "delayAvoided": [
+    { "day": "Mon", "hours": 45 },
+    { "day": "Tue", "hours": 52 },
+    { "day": "Wed", "hours": 38 },
+    { "day": "Thu", "hours": 65 },
+    { "day": "Fri", "hours": 48 },
+    { "day": "Sat", "hours": 30 },
+    { "day": "Sun", "hours": 25 }
+  ],
+  "statusBreakdown": [
+    { "name": "On Track", "value": 650 },
+    { "name": "Rerouted", "value": 120 },
+    { "name": "Delayed", "value": 45 },
+    { "name": "Delivered", "value": 605 }
+  ],
+  "bottlenecks": [
+    { "hub": "Shanghai", "disruptions": 12, "avgDelay": 14.5 },
+    { "hub": "Rotterdam", "disruptions": 10, "avgDelay": 18.2 },
+    { "hub": "Singapore", "disruptions": 8, "avgDelay": 9.4 },
+    { "hub": "Dubai", "disruptions": 5, "avgDelay": 11.0 }
+  ]
+}

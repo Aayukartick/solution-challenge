@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# SmartSupplyChain: Resilient Logistics & Dynamic Optimization
 
-## Getting Started
+SmartSupplyChain is a modern Next.js 14 web application designed to monitor global logistics networks in real-time. It preemptively detects transit disruptions (weather, port congestion, breakdowns) and recommends optimized route adjustments using a live simulation engine.
 
-First, run the development server:
+## 🚀 Key Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Command Dashboard:** Live SVG-based world map with animated shipment paths and real-time KPIs.
+- **Shipment Registry:** Filterable and searchable registry of all active and completed shipments.
+- **Disruption Monitor:** Real-time feed of detected risks with severity levels and historical impact heatmaps.
+- **Route Optimization Center:** Preemptive rerouting queue with AI-confidence scores and an "Auto-Optimize" toggle.
+- **Performance Analytics:** Comprehensive dashboards tracking on-time rates, delay avoidance, and bottleneck trends.
+- **Simulation Engine:** In-memory event generator that injects disruptions and calculates impacts every 8-12 seconds.
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **Styling:** Tailwind CSS
+- **State Management:** React Context API + Hooks
+- **Data Visualization:** Recharts
+- **Icons:** Lucide React
+- **Maps:** Custom Animated SVG
+
+## 📂 Project Structure
+
+```text
+/app
+  /page.jsx                # Command Dashboard
+  /shipments/page.jsx      # Shipment Registry
+  /disruptions/page.jsx    # Disruption Monitor
+  /rerouting/page.jsx      # Route Optimization
+  /analytics/page.jsx      # Performance Analytics
+  layout.jsx               # Global layout & Context Provider
+/components
+  ShipmentMap.jsx          # SVG-based world map
+  StatCard.jsx             # KPI display cards
+  Sidebar.jsx              # Main navigation
+  AlertBanner.jsx          # Real-time warning system
+/context
+  SupplyChainContext.jsx   # Global application state
+  SimulationEngine.jsx     # Live event simulator
+/data
+  mockShipments.json       # Seed shipment data
+  mockDisruptions.json     # Initial disruption data
+  mockAnalytics.json       # Historical performance data
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🏁 Getting Started
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Open the application:**
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-To learn more about Next.js, take a look at the following resources:
+## 📡 Simulation Details
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The application features a built-in `SimulationEngine` that runs in the background. It randomly selects routes and injects disruption events (e.g., Storms in Shanghai → LA). 
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Manual Mode:** Alerts appear in the dashboard and rerouting center, requiring user approval.
+- **Auto-Optimize Mode:** The system automatically selects and applies the best alternative route when a disruption is detected.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built with ❤️ for resilient supply chains.*

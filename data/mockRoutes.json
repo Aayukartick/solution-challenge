@@ -1,0 +1,33 @@
+[
+  {
+    "id": "R1",
+    "from": "Shanghai",
+    "to": "Los Angeles",
+    "via": ["Singapore"],
+    "durationHrs": 336,
+    "alternatives": [
+      { "via": ["Tokyo", "Vancouver"], "durationHrs": 312, "costDelta": 180 },
+      { "via": ["Busan", "Seattle"], "durationHrs": 298, "costDelta": 420 }
+    ]
+  },
+  {
+    "id": "R2",
+    "from": "Rotterdam",
+    "to": "New York",
+    "via": [],
+    "durationHrs": 168,
+    "alternatives": [
+      { "via": ["Halifax"], "durationHrs": 180, "costDelta": 100 }
+    ]
+  },
+  {
+    "id": "R3",
+    "from": "Dubai",
+    "to": "Mumbai",
+    "via": [],
+    "durationHrs": 72,
+    "alternatives": [
+      { "via": ["Karachi"], "durationHrs": 84, "costDelta": 50 }
+    ]
+  }
+]

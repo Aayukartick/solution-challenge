@@ -1,0 +1,79 @@
+[
+  {
+    "id": "SHP-10041",
+    "origin": "Shanghai",
+    "destination": "Los Angeles",
+    "cargo": "Electronics",
+    "carrier": "Pacific Freight Co.",
+    "eta": "2025-05-03T14:00:00Z",
+    "status": "On Track",
+    "riskScore": 12,
+    "route": ["Shanghai", "Singapore", "Los Angeles"],
+    "currentLeg": 1,
+    "activityLog": [
+      { "time": "2025-04-28T06:00:00Z", "note": "Departed Shanghai port" },
+      { "time": "2025-04-28T18:00:00Z", "note": "Arrived Singapore hub" }
+    ]
+  },
+  {
+    "id": "SHP-10042",
+    "origin": "Rotterdam",
+    "destination": "New York",
+    "cargo": "Automotive Parts",
+    "carrier": "Atlantic Trans",
+    "eta": "2025-05-05T08:00:00Z",
+    "status": "On Track",
+    "riskScore": 5,
+    "route": ["Rotterdam", "New York"],
+    "currentLeg": 0,
+    "activityLog": [
+      { "time": "2025-04-29T10:00:00Z", "note": "Loading at Rotterdam" }
+    ]
+  },
+  {
+    "id": "SHP-10043",
+    "origin": "Dubai",
+    "destination": "Mumbai",
+    "cargo": "Textiles",
+    "carrier": "Gulf Express",
+    "eta": "2025-05-01T12:00:00Z",
+    "status": "At Risk",
+    "riskScore": 65,
+    "route": ["Dubai", "Mumbai"],
+    "currentLeg": 0,
+    "activityLog": [
+      { "time": "2025-04-28T14:00:00Z", "note": "Departed Dubai" }
+    ]
+  },
+  {
+    "id": "SHP-10044",
+    "origin": "Singapore",
+    "destination": "Lagos",
+    "cargo": "Medical Supplies",
+    "carrier": "Global Logistics",
+    "eta": "2025-05-10T16:00:00Z",
+    "status": "On Track",
+    "riskScore": 8,
+    "route": ["Singapore", "Mumbai", "Lagos"],
+    "currentLeg": 0,
+    "activityLog": [
+      { "time": "2025-04-29T04:00:00Z", "note": "In Transit to Mumbai" }
+    ]
+  },
+  {
+    "id": "SHP-10045",
+    "origin": "Mumbai",
+    "destination": "Shanghai",
+    "cargo": "Machinery",
+    "carrier": "Asian Freight",
+    "eta": "2025-05-04T09:00:00Z",
+    "status": "Delayed",
+    "riskScore": 90,
+    "route": ["Mumbai", "Singapore", "Shanghai"],
+    "currentLeg": 1,
+    "activityLog": [
+      { "time": "2025-04-27T11:00:00Z", "note": "Departed Mumbai" },
+      { "time": "2025-04-29T02:00:00Z", "note": "Delayed at Singapore port" }
+    ]
+  }
+]

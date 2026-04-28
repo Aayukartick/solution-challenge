@@ -1,0 +1,22 @@
+[
+  {
+    "id": "DIS-001",
+    "type": "Weather",
+    "affectedRoute": "Shanghai → Los Angeles",
+    "severity": "High",
+    "estimatedDelayHrs": 18,
+    "affectedShipments": ["SHP-10041"],
+    "detectedAt": "2025-04-28T09:15:00Z",
+    "status": "Active"
+  },
+  {
+    "id": "DIS-002",
+    "type": "Port Congestion",
+    "affectedRoute": "Rotterdam → New York",
+    "severity": "Medium",
+    "estimatedDelayHrs": 12,
+    "affectedShipments": ["SHP-10042"],
+    "detectedAt": "2025-04-28T11:30:00Z",
+    "status": "Active"
+  }
+]
